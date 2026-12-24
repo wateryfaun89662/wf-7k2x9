@@ -1,0 +1,9 @@
+node_modules/
+out/
+mc-assets/
+public/mc-preview/
+*.jar
+*.png
+*.wav
+*.mp3
+__pycache__/
