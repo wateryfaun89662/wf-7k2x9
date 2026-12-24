@@ -1,0 +1,28 @@
+{
+ "slug": "trident",
+ "stage": "public/mc-preview/trident",
+ "voice": "audio/vo.wav",
+ "comp": "Trident",
+ "comp60": "Trident-60",
+ "sections": {
+  "1": [
+   "01",
+   "05"
+  ],
+  "2": [
+   "06",
+   "10"
+  ],
+  "3": [
+   "11",
+   "13"
+  ]
+ },
+ "direction": {},
+ "skins": {
+  "l": "l",
+  "steve": "steve"
+ },
+ "motion": "vanilla",
+ "gaitSync": true
+}

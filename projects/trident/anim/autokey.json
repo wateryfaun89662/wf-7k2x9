@@ -1,0 +1,1678 @@
+{
+ "cast": {
+  "l": {
+   "skin": "l",
+   "h": 1.8
+  },
+  "steve": {
+   "skin": "steve",
+   "h": 1.8
+  }
+ },
+ "shots": {
+  "01": {
+   "cam": {
+    "from": "WIDE",
+    "move": "drift"
+   },
+   "figs": {
+    "l": {
+     "at": [
+      0,
+      0,
+      -6
+     ],
+     "facing": 25,
+     "look": "steve"
+    },
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180,
+     "look": "l"
+    }
+   },
+   "acts": {
+    "l": [
+     {
+      "kind": "swing",
+      "f": "@lempar",
+      "len": 14
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": "l"
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0,
+        1.3,
+        -5.6
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "hidden": true
+      },
+      {
+       "f": 15,
+       "at": [
+        0,
+        1.3,
+        -5.6
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "hidden": true
+      },
+      {
+       "f": 16,
+       "at": [
+        0,
+        1.5,
+        -5.4
+       ],
+       "rot": [
+        75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 70,
+       "at": [
+        0,
+        1.9,
+        0
+       ],
+       "rot": [
+        75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 109,
+       "at": [
+        0,
+        1.5,
+        4.2
+       ],
+       "rot": [
+        75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": "trident"
+      },
+      {
+       "f": 16,
+       "item": null
+      }
+     ]
+    },
+    "trails": [
+     {
+      "prop": "trident",
+      "color": "#7fd4ff",
+      "len": 10
+     }
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "l",
+      "min": 0.18,
+      "f": [
+       0,
+       "@lempar"
+      ]
+     },
+     {
+      "id": "steve",
+      "min": 0.07,
+      "f": [
+       0,
+       "end"
+      ]
+     },
+     {
+      "name": "trident",
+      "at": [
+       0,
+       1.9,
+       0
+      ],
+      "f": [
+       60,
+       80
+      ]
+     }
+    ]
+   },
+   "fit": false
+  },
+  "02": {
+   "cam": {
+    "from": "MID",
+    "move": "push"
+   },
+   "figs": {
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180
+    }
+   },
+   "acts": {
+    "steve": [
+     {
+      "kind": "doubleTake",
+      "f": "@balik",
+      "len": 12
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": null,
+     "at": [
+      0.7,
+      0.15,
+      5.6
+     ]
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0,
+        1.5,
+        4.2
+       ],
+       "rot": [
+        75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 40,
+       "at": [
+        0,
+        1.2,
+        4.6
+       ],
+       "rot": [
+        45,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 90,
+       "at": [
+        0,
+        0.5,
+        4.8
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 109,
+       "at": [
+        0.4,
+        0.18,
+        4.8
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ],
+       "scale": 1.7
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": null
+      }
+     ]
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "steve",
+      "min": 0.15,
+      "f": [
+       0,
+       "end"
+      ]
+     },
+     {
+      "name": "trident",
+      "at": [
+       0.2,
+       0.4,
+       4.8
+      ],
+      "f": [
+       "@balik",
+       "end"
+      ]
+     }
+    ]
+   }
+  },
+  "03": {
+   "cam": {
+    "from": "LANE",
+    "move": "drift"
+   },
+   "figs": {
+    "l": {
+     "at": [
+      0,
+      0,
+      -6
+     ],
+     "facing": 0,
+     "look": "steve"
+    },
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180,
+     "look": "l"
+    }
+   },
+   "acts": {
+    "steve": [
+     {
+      "kind": "hurt",
+      "f": "@menghantam",
+      "len": 12
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": "l"
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0,
+        1.8,
+        -2
+       ],
+       "rot": [
+        75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 43,
+       "at": [
+        0,
+        1.4,
+        5.5
+       ],
+       "rot": [
+        75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 60,
+       "at": [
+        0,
+        1.2,
+        5.2
+       ],
+       "rot": [
+        -45,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 100,
+       "at": [
+        0,
+        1.9,
+        0
+       ],
+       "rot": [
+        -75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 139,
+       "at": [
+        0,
+        1.5,
+        -4.6
+       ],
+       "rot": [
+        -75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": null
+      }
+     ]
+    },
+    "trails": [
+     {
+      "prop": "trident",
+      "color": "#7fd4ff",
+      "len": 10
+     }
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "steve",
+      "min": 0.07,
+      "f": [
+       "@menghantam",
+       "@menghantam+10"
+      ]
+     },
+     {
+      "name": "trident",
+      "at": [
+       0,
+       1.9,
+       0
+      ],
+      "f": [
+       95,
+       110
+      ]
+     }
+    ]
+   },
+   "fit": false
+  },
+  "04": {
+   "cam": {
+    "from": "L_CLOSE",
+    "move": "push"
+   },
+   "figs": {
+    "l": {
+     "at": [
+      0,
+      0,
+      -6
+     ],
+     "facing": 160,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "l": [
+     {
+      "kind": "nod",
+      "f": "@tangan",
+      "len": 16
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": "l"
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0,
+        1.5,
+        -4.9
+       ],
+       "rot": [
+        -75,
+        0,
+        0
+       ]
+      },
+      {
+       "f": 20,
+       "at": [
+        0,
+        1.35,
+        -5.55
+       ],
+       "rot": [
+        -30,
+        0,
+        0
+       ]
+      },
+      {
+       "f": 36,
+       "at": [
+        0,
+        1.3,
+        -5.6
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "hidden": true
+      },
+      {
+       "f": 96,
+       "at": [
+        0,
+        1.3,
+        -5.6
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "hidden": true
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": null
+      },
+      {
+       "f": 36,
+       "item": "trident"
+      }
+     ]
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "l",
+      "min": 0.35,
+      "f": [
+       0,
+       "end"
+      ]
+     }
+    ]
+   }
+  },
+  "05": {
+   "cam": {
+    "from": "STEVE_FEET",
+    "move": "drift"
+   },
+   "figs": {
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180
+    }
+   },
+   "acts": {
+    "steve": [
+     {
+      "kind": "headDrop",
+      "f": "@berhenti",
+      "len": 30
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": null,
+     "at": [
+      0.7,
+      0.15,
+      5.6
+     ]
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      },
+      {
+       "f": 147,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": null
+      }
+     ]
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "steve",
+      "min": 0.3,
+      "f": [
+       0,
+       "end"
+      ]
+     },
+     {
+      "name": "trident",
+      "at": [
+       0.7,
+       0.15,
+       5.6
+      ],
+      "f": [
+       "@berhenti",
+       "end"
+      ]
+     }
+    ]
+   }
+  },
+  "06": {
+   "cam": {
+    "from": "STEVE_CLOSE",
+    "move": "push"
+   },
+   "figs": {
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180,
+     "look": "cam"
+    }
+   },
+   "acts": {
+    "steve": [
+     {
+      "kind": "headShake",
+      "f": "@membunuh",
+      "len": 24
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": null,
+     "at": [
+      0.7,
+      0.15,
+      5.6
+     ]
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      },
+      {
+       "f": 115,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": null
+      }
+     ]
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "steve",
+      "min": 0.4,
+      "f": [
+       0,
+       "end"
+      ]
+     }
+    ]
+   }
+  },
+  "07": {
+   "cam": {
+    "from": "TOP",
+    "move": "hold"
+   },
+   "figs": {
+    "l": {
+     "at": [
+      0,
+      0,
+      -6
+     ],
+     "facing": 0,
+     "look": "steve"
+    },
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180,
+     "look": "l"
+    }
+   },
+   "acts": {},
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": "l"
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0,
+        1.3,
+        -5.6
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "hidden": true
+      },
+      {
+       "f": 116,
+       "at": [
+        0,
+        1.3,
+        -5.6
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "hidden": true
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": "trident"
+      }
+     ]
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "l",
+      "min": 0.1,
+      "f": [
+       0,
+       "end"
+      ]
+     },
+     {
+      "id": "steve",
+      "min": 0.06,
+      "f": [
+       0,
+       "end"
+      ]
+     }
+    ]
+   },
+   "fit": false
+  },
+  "08": {
+   "cam": {
+    "from": "LANE2",
+    "move": "track"
+   },
+   "figs": {
+    "l": {
+     "at": [
+      0,
+      0,
+      -6
+     ],
+     "facing": 0,
+     "look": "steve"
+    },
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180,
+     "look": "l"
+    }
+   },
+   "acts": {
+    "l": [
+     {
+      "kind": "swing",
+      "f": "@lempar",
+      "len": 18
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": "l"
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0,
+        1.3,
+        -5.6
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "hidden": true
+      },
+      {
+       "f": 86,
+       "at": [
+        0,
+        1.5,
+        -5.4
+       ],
+       "rot": [
+        75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 123,
+       "at": [
+        0,
+        1.9,
+        1.5
+       ],
+       "rot": [
+        75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": "trident"
+      },
+      {
+       "f": 86,
+       "item": null
+      }
+     ]
+    },
+    "trails": [
+     {
+      "prop": "trident",
+      "color": "#7fd4ff",
+      "len": 12
+     }
+    ],
+    "mobs": {
+     "l": [
+      {
+       "f": 0,
+       "at": [
+        0,
+        0,
+        -6
+       ],
+       "facing": 0
+      },
+      {
+       "f": 85,
+       "at": [
+        0,
+        0,
+        -6
+       ],
+       "facing": 0
+      },
+      {
+       "f": 86,
+       "at": [
+        0,
+        0,
+        -6
+       ],
+       "facing": 0,
+       "hidden": true
+      },
+      {
+       "f": 123,
+       "at": [
+        0,
+        0,
+        -6
+       ],
+       "facing": 0,
+       "hidden": true
+      }
+     ],
+     "steve": [
+      {
+       "f": 0,
+       "at": [
+        0,
+        0,
+        6
+       ],
+       "facing": 180
+      },
+      {
+       "f": 123,
+       "at": [
+        0,
+        0,
+        6
+       ],
+       "facing": 180
+      }
+     ]
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "steve",
+      "min": 0.07,
+      "f": [
+       0,
+       "end"
+      ]
+     },
+     {
+      "name": "trident",
+      "at": [
+       0,
+       1.9,
+       1.5
+      ],
+      "f": [
+       115,
+       123
+      ]
+     }
+    ]
+   }
+  },
+  "09": {
+   "cam": {
+    "from": "STEVE_MED",
+    "move": "crash"
+   },
+   "figs": {
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180
+    }
+   },
+   "acts": {
+    "steve": [
+     {
+      "kind": "hurt",
+      "f": "@kena",
+      "len": 14
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": null,
+     "at": [
+      0.7,
+      0.15,
+      5.6
+     ]
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0,
+        1.9,
+        1.5
+       ],
+       "rot": [
+        75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 11,
+       "at": [
+        0,
+        1.4,
+        5.5
+       ],
+       "rot": [
+        75,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 30,
+       "at": [
+        0.3,
+        0.9,
+        5.4
+       ],
+       "rot": [
+        40,
+        0,
+        0
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 60,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ],
+       "scale": 1.7
+      },
+      {
+       "f": 113,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ],
+       "scale": 1.7
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": null
+      }
+     ]
+    },
+    "hud": [
+     {
+      "label": "HP",
+      "keys": [
+       [
+        0,
+        20
+       ],
+       [
+        101,
+        20
+       ],
+       [
+        102,
+        12
+       ],
+       [
+        113,
+        12
+       ]
+      ],
+      "x": 8,
+      "y": 11,
+      "size": 84,
+      "from": 20,
+      "to": 113
+     }
+    ]
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "steve",
+      "min": 0.3,
+      "f": [
+       0,
+       "end"
+      ]
+     }
+    ]
+   }
+  },
+  "10": {
+   "cam": {
+    "from": "FEET_LOW",
+    "move": "push"
+   },
+   "figs": {
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180
+    }
+   },
+   "acts": {
+    "steve": [
+     {
+      "kind": "headDrop",
+      "f": "@kaki",
+      "len": 24
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": null,
+     "at": [
+      0.7,
+      0.15,
+      5.6
+     ]
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0.3,
+        0.9,
+        5.4
+       ],
+       "rot": [
+        40,
+        0,
+        0
+       ]
+      },
+      {
+       "f": 42,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      },
+      {
+       "f": 86,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": null
+      }
+     ]
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "name": "trident",
+      "at": [
+       0.7,
+       0.15,
+       5.6
+      ],
+      "f": [
+       "@kaki",
+       "end"
+      ]
+     }
+    ]
+   }
+  },
+  "11": {
+   "cam": {
+    "from": "FEET_WIDE",
+    "move": "drift"
+   },
+   "figs": {
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180
+    }
+   },
+   "acts": {
+    "steve": [
+     {
+      "kind": "sigh",
+      "f": "@diam",
+      "len": 30
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": null,
+     "at": [
+      0.7,
+      0.15,
+      5.6
+     ]
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      },
+      {
+       "f": 91,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": null
+      }
+     ]
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "steve",
+      "min": 0.15,
+      "f": [
+       0,
+       "end"
+      ]
+     },
+     {
+      "name": "trident",
+      "at": [
+       0.7,
+       0.15,
+       5.6
+      ],
+      "f": [
+       0,
+       "end"
+      ]
+     }
+    ]
+   }
+  },
+  "12": {
+   "cam": {
+    "from": "WIDE",
+    "move": "drift"
+   },
+   "figs": {
+    "l": {
+     "at": [
+      0,
+      0,
+      -6
+     ],
+     "facing": 0,
+     "look": "steve"
+    },
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180,
+     "look": "l"
+    }
+   },
+   "acts": {
+    "l": [
+     {
+      "kind": "spawn",
+      "f": "@login",
+      "len": 12
+     }
+    ],
+    "steve": [
+     {
+      "kind": "doubleTake",
+      "f": "@login",
+      "len": 14
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": "l"
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      },
+      {
+       "f": 69,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": null
+      }
+     ]
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "steve",
+      "min": 0.07,
+      "f": [
+       0,
+       "end"
+      ]
+     },
+     {
+      "id": "l",
+      "min": 0.18,
+      "f": [
+       "@login",
+       "end"
+      ]
+     }
+    ]
+   },
+   "fit": false
+  },
+  "13": {
+   "cam": {
+    "from": "L_MED",
+    "move": "push"
+   },
+   "figs": {
+    "l": {
+     "at": [
+      0,
+      0,
+      -6
+     ],
+     "facing": 180,
+     "look": "cam"
+    },
+    "steve": {
+     "at": [
+      0,
+      0,
+      6
+     ],
+     "facing": 180,
+     "look": "l"
+    }
+   },
+   "acts": {
+    "l": [
+     {
+      "kind": "lift",
+      "f": "@muncul",
+      "len": 30
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "trident",
+     "item": "trident",
+     "heldBy": "l"
+    }
+   ],
+   "raw": {
+    "props": {
+     "trident": [
+      {
+       "f": 0,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      },
+      {
+       "f": 29,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ]
+      },
+      {
+       "f": 30,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ],
+       "hidden": true
+      },
+      {
+       "f": 84,
+       "at": [
+        0.7,
+        0.15,
+        5.6
+       ],
+       "rot": [
+        -85,
+        0,
+        20
+       ],
+       "hidden": true
+      }
+     ]
+    },
+    "held": {
+     "l": [
+      {
+       "f": 0,
+       "item": null
+      },
+      {
+       "f": 30,
+       "item": "trident"
+      }
+     ]
+    }
+   },
+   "compose": {
+    "see": [
+     {
+      "id": "l",
+      "min": 0.3,
+      "f": [
+       0,
+       "end"
+      ]
+     }
+    ]
+   },
+   "fit": false
+  }
+ }
+}
