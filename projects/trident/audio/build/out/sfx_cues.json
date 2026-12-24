@@ -1,0 +1,138 @@
+[
+[
+14.0,
+"item_trident_throw2",
+-20.0,
+"01 whoosh lemparan",
+"main",
+1.0
+],
+[
+104.0,
+"random_fizz",
+-24.0,
+"02 poof disconnect",
+"main",
+1.0
+],
+[
+247.0,
+"item_trident_pierce2",
+-18.0,
+"03 thunk hantaman",
+"main",
+1.0
+],
+[
+247.0,
+"damage_hit1",
+-22.0,
+"03 hurt Steve",
+"main",
+1.0
+],
+[
+307.0,
+"item_trident_return2",
+-22.0,
+"03 whoosh balik",
+"main",
+1.0
+],
+[
+346.0,
+"random_pop",
+-26.0,
+"04 tangkap item pelan",
+"main",
+1.0
+],
+[
+725.0,
+"dig_stone4",
+-33.0215376975719,
+"07 tick melambat",
+"main",
+1.0
+],
+[
+739.0,
+"dig_stone1",
+-33.33362339058353,
+"",
+"main",
+1.0
+],
+[
+749.0,
+"item_trident_throw1",
+-20.0,
+"08 whoosh slow-mo",
+"main",
+0.7
+],
+[
+755.0,
+"dig_stone4",
+-33.20697556797659,
+"",
+"main",
+1.0
+],
+[
+829.0,
+"random_fizz",
+-24.0,
+"08 poof disconnect",
+"main",
+1.0
+],
+[
+868.0,
+"item_trident_pierce1",
+-16.0,
+"09 kena, HP turun",
+"main",
+1.0
+],
+[
+868.0,
+"damage_hit2",
+-20.0,
+"09 hurt Steve",
+"main",
+1.0
+],
+[
+994.0,
+"item_trident_ground_impact4",
+-20.0,
+"10 denting jatuh ke batu",
+"main",
+1.0
+],
+[
+1158.0,
+"random_fizz",
+-24.0,
+"12 poof login (kata login f1158)",
+"main",
+1.0
+],
+[
+1207.0,
+"random_pop",
+-20.0,
+"13 pop item muncul di inventory",
+"main",
+1.0
+],
+[
+1207.0,
+"item_trident_return1",
+-26.0,
+"13 nada penutup return",
+"main",
+1.0
+]
+]

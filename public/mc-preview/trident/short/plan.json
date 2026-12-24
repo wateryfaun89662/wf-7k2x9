@@ -1,0 +1,340 @@
+{
+ "schemaVersion": "1.0.0",
+ "kind": "AnimationPlan",
+ "script": {
+  "file": "projects/trident/SCRIPT.md",
+  "sha256": ""
+ },
+ "fps": 30,
+ "generatedBy": {
+  "backend": "skill",
+  "model": "mcshort"
+ },
+ "shots": [
+  {
+   "shotId": "01",
+   "take": null,
+   "startSec": 0.0,
+   "endSec": 3.466666666666667,
+   "startFrame": 0,
+   "endFrame": 104,
+   "environmentId": "a01",
+   "charactersPresent": [],
+   "narrationText": "Kalau kamu lempar trident Loyalty ke player lain terus langsung",
+   "cameraDirectives": [
+    {
+     "id": "01-cam",
+     "startFrame": 0,
+     "endFrame": 104,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "02",
+   "take": null,
+   "startSec": 3.466666666666667,
+   "endSec": 6.633333333333334,
+   "startFrame": 104,
+   "endFrame": 199,
+   "environmentId": "a02",
+   "charactersPresent": [],
+   "narrationText": "keluar dari game, trident itu bakal balik ke mana?",
+   "cameraDirectives": [
+    {
+     "id": "02-cam",
+     "startFrame": 104,
+     "endFrame": 199,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "03",
+   "take": null,
+   "startSec": 6.633333333333334,
+   "endSec": 11.366666666666667,
+   "startFrame": 199,
+   "endFrame": 341,
+   "environmentId": "a03",
+   "charactersPresent": [],
+   "narrationText": "Soalnya biasanya, habis menghantam target, trident Loyalty terbang balik sendiri",
+   "cameraDirectives": [
+    {
+     "id": "03-cam",
+     "startFrame": 199,
+     "endFrame": 341,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "04",
+   "take": null,
+   "startSec": 11.366666666666667,
+   "endSec": 14.066666666666666,
+   "startFrame": 341,
+   "endFrame": 422,
+   "environmentId": "a04",
+   "charactersPresent": [],
+   "narrationText": "lalu masuk lagi ke tangan pemilik yang melemparnya.",
+   "cameraDirectives": [
+    {
+     "id": "04-cam",
+     "startFrame": 341,
+     "endFrame": 422,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "05",
+   "take": null,
+   "startSec": 14.066666666666666,
+   "endSec": 18.1,
+   "startFrame": 422,
+   "endFrame": 543,
+   "environmentId": "a05",
+   "charactersPresent": [],
+   "narrationText": "Jadi kalau pemiliknya mendadak hilang, trident itu berhenti di mana?",
+   "cameraDirectives": [
+    {
+     "id": "05-cam",
+     "startFrame": 422,
+     "endFrame": 543,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "06",
+   "take": null,
+   "startSec": 18.1,
+   "endSec": 21.366666666666667,
+   "startFrame": 543,
+   "endFrame": 641,
+   "environmentId": "a06",
+   "charactersPresent": [],
+   "narrationText": "Dan apa lemparannya masih tetap bisa membunuh targetnya?",
+   "cameraDirectives": [
+    {
+     "id": "06-cam",
+     "startFrame": 543,
+     "endFrame": 641,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "07",
+   "take": null,
+   "startSec": 21.366666666666667,
+   "endSec": 24.966666666666665,
+   "startFrame": 641,
+   "endFrame": 749,
+   "environmentId": "a07",
+   "charactersPresent": [],
+   "narrationText": "Buat ngetesnya, aku pakai dua akun, pelankan tick game,",
+   "cameraDirectives": [
+    {
+     "id": "07-cam",
+     "startFrame": 641,
+     "endFrame": 749,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "08",
+   "take": null,
+   "startSec": 24.966666666666665,
+   "endSec": 28.133333333333333,
+   "startFrame": 749,
+   "endFrame": 844,
+   "environmentId": "a08",
+   "charactersPresent": [],
+   "narrationText": "lempar trident-nya, lalu akun pelempar langsung disconnect.",
+   "cameraDirectives": [
+    {
+     "id": "08-cam",
+     "startFrame": 749,
+     "endFrame": 844,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "09",
+   "take": null,
+   "startSec": 28.133333333333333,
+   "endSec": 32.5,
+   "startFrame": 844,
+   "endFrame": 975,
+   "environmentId": "a09",
+   "charactersPresent": [],
+   "narrationText": "Setelah kena, HP akun kedua turun dari 20 ke 12,",
+   "cameraDirectives": [
+    {
+     "id": "09-cam",
+     "startFrame": 844,
+     "endFrame": 975,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "10",
+   "take": null,
+   "startSec": 32.5,
+   "endSec": 34.43333333333333,
+   "startFrame": 975,
+   "endFrame": 1033,
+   "environmentId": "a10",
+   "charactersPresent": [],
+   "narrationText": "dan trident-nya jatuh di kaki target",
+   "cameraDirectives": [
+    {
+     "id": "10-cam",
+     "startFrame": 975,
+     "endFrame": 1033,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "11",
+   "take": null,
+   "startSec": 34.43333333333333,
+   "endSec": 37.4,
+   "startFrame": 1033,
+   "endFrame": 1122,
+   "environmentId": "a11",
+   "charactersPresent": [],
+   "narrationText": "lalu diam di sana sampai aku login lagi,",
+   "cameraDirectives": [
+    {
+     "id": "11-cam",
+     "startFrame": 1033,
+     "endFrame": 1122,
+     "action": "camera.dissolve",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "12",
+   "take": null,
+   "startSec": 37.4,
+   "endSec": 39.36666666666667,
+   "startFrame": 1122,
+   "endFrame": 1181,
+   "environmentId": "a12",
+   "charactersPresent": [],
+   "narrationText": "dan ternyata begitu aku login,",
+   "cameraDirectives": [
+    {
+     "id": "12-cam",
+     "startFrame": 1122,
+     "endFrame": 1181,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "13",
+   "take": null,
+   "startSec": 39.36666666666667,
+   "endSec": 42.0,
+   "startFrame": 1181,
+   "endFrame": 1260,
+   "environmentId": "a13",
+   "charactersPresent": [],
+   "narrationText": "trident itu langsung muncul lagi di inventory-ku.",
+   "cameraDirectives": [
+    {
+     "id": "13-cam",
+     "startFrame": 1181,
+     "endFrame": 1260,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  }
+ ]
+}
